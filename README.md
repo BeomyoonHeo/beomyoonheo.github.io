@@ -3,10 +3,7 @@
 Play 스토어 등록정보의 '개발자 웹사이트'로 쓸 정적 사이트. AdMob 앱 인증용 `app-ads.txt`를 도메인 루트에 두는 것이 목적이다. GitHub Pages 사용자 사이트(`<계정>.github.io` 저장소)에 이 디렉토리 내용을 그대로 올린다.
 
 - `index.html`: 앱 목록, 앱별 개인정보처리방침(Notion) 링크, 공개 문의 이메일
-- `app-ads.txt`: AdMob 계정을 만든 뒤 게시자 ID로 추가한다. AdMob 콘솔의 '앱 → app-ads.txt' 화면에 나오는 한 줄을 그대로 쓴다.
-  ```
-  google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
-  ```
+- `app-ads.txt`: 게시자 ID `pub-8816524063517876`(애드센스·AdMob 공용) 한 줄. AdMob 콘솔의 '앱 → app-ads.txt' 화면에 나오는 줄과 같아야 한다.
 - 새 앱을 내면 `index.html` 목록에 한 줄 추가한다.
 
 ## 연결 순서
